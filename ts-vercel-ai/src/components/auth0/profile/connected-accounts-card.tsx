@@ -41,13 +41,13 @@ export default function ConnectedAccountsCard({
   return (
     <div className="bg-white/10 backdrop-blur-sm rounded-lg border border-white/20 p-6">
       <div className="flex items-center justify-between mb-6">
-        <h2 className="text-xl font-semibold text-white">Connected Accounts</h2>
-        <span className="text-sm text-white/60">{connectedAccounts.length} connected</span>
+        <h2 className="text-xl font-semibold text-black">Connected Accounts</h2>
+        <span className="text-sm text-black/60">{connectedAccounts.length} connected</span>
       </div>
 
       {loading ? (
         <div className="flex items-center justify-center py-8">
-          <Loader2 className="h-6 w-6 animate-spin text-white/60" />
+          <Loader2 className="h-6 w-6 animate-spin text-black/60" />
         </div>
       ) : (
         <div className="space-y-4">
@@ -62,7 +62,7 @@ export default function ConnectedAccountsCard({
                   >
                     <div className="flex-1">
                       <div className="flex items-center justify-between">
-                        <p className="text-sm font-medium text-white">{account.connection}</p>
+                        <p className="text-sm font-medium text-black">{account.connection}</p>
                         <button
                           onClick={() => handleDelete(account.id)}
                           disabled={deletingId === account.id}
@@ -77,7 +77,7 @@ export default function ConnectedAccountsCard({
                         </button>
                       </div>
                       <div className="flex items-center justify-between mb-2">
-                        <div className="flex gap-4 text-xs text-white/60">
+                        <div className="flex gap-4 text-xs text-black/60">
                           {account.created_at && (
                             <span>Created: {format(new Date(account.created_at), 'dd-MMM-yy HH:mm')}</span>
                           )}
@@ -88,12 +88,12 @@ export default function ConnectedAccountsCard({
                       </div>
                       {account.scopes && account.scopes.length > 0 && (
                         <div className="flex items-center gap-2">
-                          <span className="text-xs text-white/60">Scopes:</span>
+                          <span className="text-xs text-black/60">Scopes:</span>
                           <div className="flex flex-wrap gap-1.5">
                             {account.scopes.map((scope) => (
                               <span
                                 key={scope}
-                                className="text-xs bg-white/10 px-2 py-0.5 rounded text-white/80 border border-white/5 truncate max-w-[250px]"
+                                className="text-xs bg-white/10 px-2 py-0.5 rounded text-black/80 border border-white/5 truncate max-w-[250px]"
                                 title={scope}
                               >
                                 {scope}
@@ -109,8 +109,8 @@ export default function ConnectedAccountsCard({
             </div>
           ) : (
             <div className="text-center py-8">
-              <UserPlus className="h-12 w-12 text-white/40 mx-auto mb-3" />
-              <p className="text-white/60">No additional accounts connected</p>
+              <UserPlus className="h-12 w-12 text-black/40 mx-auto mb-3" />
+              <p className="text-black/60">No additional accounts connected</p>
             </div>
           )}
 

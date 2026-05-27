@@ -36,9 +36,9 @@ export default function UserInfoCard({ user }: { user: KeyValueMap }) {
 
         {/* Basic Info */}
         <div className="text-center space-y-2">
-          <h2 className="text-2xl font-semibold text-white">{user.name || user.nickname || 'User'}</h2>
+          <h2 className="text-2xl font-semibold text-black">{user.name || user.nickname || 'User'}</h2>
           {user.email && (
-            <p className="text-white/70 flex items-center gap-2 justify-center">
+            <p className="text-black/70 flex items-center gap-2 justify-center">
               <Mail className="h-4 w-4" />
               {user.email}
               {user.email_verified && (
@@ -54,46 +54,46 @@ export default function UserInfoCard({ user }: { user: KeyValueMap }) {
       {/* Detailed Information */}
       <div className="mt-6 space-y-4">
         <div className="border-t border-white/20 pt-4">
-          <h3 className="text-lg font-medium text-white mb-3">Account Details</h3>
+          <h3 className="text-lg font-medium text-black mb-3">Account Details</h3>
 
           <div className="space-y-3 text-sm">
             {user.sub && (
               <div className="flex items-center gap-2">
-                <User className="h-4 w-4 text-white/60" />
-                <span className="text-white/80">User ID:</span>
-                <span className="text-white">{user.sub}</span>
+                <User className="h-4 w-4 text-black/60" />
+                <span className="text-black/80">User ID:</span>
+                <span className="text-black">{user.sub}</span>
               </div>
             )}
 
             {user.given_name && (
               <div className="flex items-center gap-2">
-                <User className="h-4 w-4 text-white/60" />
-                <span className="text-white/80">First Name:</span>
-                <span className="text-white">{user.given_name}</span>
+                <User className="h-4 w-4 text-black/60" />
+                <span className="text-black/80">First Name:</span>
+                <span className="text-black">{user.given_name}</span>
               </div>
             )}
 
             {user.family_name && (
               <div className="flex items-center gap-2">
-                <User className="h-4 w-4 text-white/60" />
-                <span className="text-white/80">Last Name:</span>
-                <span className="text-white">{user.family_name}</span>
+                <User className="h-4 w-4 text-black/60" />
+                <span className="text-black/80">Last Name:</span>
+                <span className="text-black">{user.family_name}</span>
               </div>
             )}
 
             {user.nickname && (
               <div className="flex items-center gap-2">
-                <Globe className="h-4 w-4 text-white/60" />
-                <span className="text-white/80">Nickname:</span>
-                <span className="text-white">{user.nickname}</span>
+                <Globe className="h-4 w-4 text-black/60" />
+                <span className="text-black/80">Nickname:</span>
+                <span className="text-black">{user.nickname}</span>
               </div>
             )}
 
             {user.org_id && (
               <div className="flex items-center gap-2">
-                <Globe className="h-4 w-4 text-white/60" />
-                <span className="text-white/80">Organization ID:</span>
-                <span className="text-white">{user.org_id}</span>
+                <Globe className="h-4 w-4 text-black/60" />
+                <span className="text-black/80">Organization ID:</span>
+                <span className="text-black">{user.org_id}</span>
               </div>
             )}
           </div>

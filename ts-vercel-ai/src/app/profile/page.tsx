@@ -16,14 +16,14 @@ export default async function ProfilePage() {
     <div className="min-h-full bg-white/5">
       <div className="max-w-4xl mx-auto p-6">
         <div className="mb-8">
-          <h1 className="text-3xl font-bold text-white mb-2">Profile</h1>
-          <p className="text-white/70">Manage your connected accounts</p>
+          <h1 className="text-3xl font-bold text-black mb-2">Profile</h1>
+          <p className="text-black/70">Manage your connected accounts</p>
         </div>
 
         <Suspense
           fallback={
             <div className="flex items-center justify-center min-h-[400px]">
-              <Loader2 className="h-8 w-8 animate-spin text-white/60" />
+              <Loader2 className="h-8 w-8 animate-spin text-black/60" />
             </div>
           }
         >
